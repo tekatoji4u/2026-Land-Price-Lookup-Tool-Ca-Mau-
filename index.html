@@ -133,7 +133,14 @@
 @media print{.skin-btn,.skin-picker{display:none!important;}}
 
 </style>
-</head>
+<style id="hd-festive-2027">@media screen{.skin-swatch.tet{background:linear-gradient(135deg,#a72c3c 48%,#ffdc85 48%)}.skin-swatch.auto{background:linear-gradient(135deg,#176048 32%,#a72c3c 33% 66%,#ffdc85 67%)}.hd-festive-strip{display:none;align-items:center;justify-content:center;gap:10px;padding:6px 10px;color:#fff;font-size:12px;font-weight:700;text-align:center;line-height:1.4;pointer-events:none;}[data-skin="noel"] .hd-festive-strip{display:flex;background:linear-gradient(100deg,#124735,#176048);}[data-skin="tet"] .hd-festive-strip{display:flex;background:linear-gradient(100deg,#96283a,#b63c45);color:#fff5db;}.hd-festive-strip svg{width:26px;height:26px;flex:none;}.hd-festive-strip .hd-tet,[data-skin="tet"] .hd-festive-strip .hd-noel{display:none;}[data-skin="tet"] .hd-festive-strip .hd-tet{display:inline;}[data-skin="noel"] .hd-festive-strip{background-image:radial-gradient(circle at 10px 8px,#fff9 0 1px,transparent 2px),linear-gradient(100deg,#124735,#176048);background-size:49px 25px,auto;}}@media print{.hd-festive-strip{display:none!important}}@media screen{:root[data-skin="tet"]{
+ --brand:#aa2b3c;--brand-2:#96283a;--accent:#ae3a4e;--bg:#fff5e4;--bg-2:#fbe8c6;--card:#fffdfa;--text:#59232b;--text-soft:#805650;--line:#f0d5a7;--line-strong:#a4b9a7;--price:#9d2942;--mark:#f7dfaa;--glass:rgba(248,243,232,.96);--switch-on:#aa2b3c;--switch-off:#d7e3d6;
+ --hero:linear-gradient(125deg,#8d1d35,#aa2b3c 65%,#b63c45);--result:linear-gradient(135deg,#9b2637,#721e2a);--radius:18px;--shadow:0 8px 22px rgba(28,64,42,.14);--noel-gold:#e6b65e;
+}
+:root[data-skin="tet"][data-theme="dark"]{
+ --brand:#ffd785;--brand-2:#214e3b;--accent:#f29aa9;--bg:#30161a;--bg-2:#60332f;--card:#48252b;--text:#fff0df;--text-soft:#e5bbaa;--line:#314c3b;--line-strong:#52715b;--price:#ffb1bd;--mark:#5e4d2c;--glass:rgba(16,37,28,.96);--switch-on:#3c9568;--switch-off:#314b3b;
+ --hero:linear-gradient(125deg,#113e2c,#6b2633 65%,#873344);--result:linear-gradient(135deg,#932f48,#652139);--shadow:0 8px 22px rgba(0,0,0,.35);--noel-gold:#ffd785;
+}[data-skin="tet"] .side-nav a.active{background:#a72c3c;color:white;}[data-skin="tet"] .topbar{border-top:3px solid #e6b65e;}}</style></head>
 <body>
 <div class="layout">
   <aside class="sidebar" aria-label="Điều hướng">
@@ -173,7 +180,7 @@
             <button type="button" class="skin-option" data-lb-skin="original" aria-pressed="false"><span class="skin-swatch original" aria-hidden="true"></span><span class="skin-option-text"><b>Gốc</b><small>Tím LandBeacon</small></span><span class="skin-check" aria-hidden="true">✓</span></button>
             <button type="button" class="skin-option" data-lb-skin="clay" aria-pressed="false"><span class="skin-swatch clay" aria-hidden="true"></span><span class="skin-option-text"><b>Clay</b><small>Pastel tím hồng · thẻ nổi</small></span><span class="skin-check" aria-hidden="true">✓</span></button>
             <button type="button" class="skin-option" data-lb-skin="soft" aria-pressed="false"><span class="skin-swatch soft" aria-hidden="true"></span><span class="skin-option-text"><b>Soft UI</b><small>Neumorphism · bóng mềm</small></span><span class="skin-check" aria-hidden="true">✓</span></button>
-            <button type="button" class="skin-option" data-lb-skin="noel" aria-pressed="false"><span class="skin-swatch noel" aria-hidden="true"></span><span class="skin-option-text"><b>Noel</b><small>Xanh thông · đỏ rượu · vàng ấm</small></span><span class="skin-check" aria-hidden="true">✓</span></button>
+            <button type="button" class="skin-option" data-lb-skin="noel" aria-pressed="false"><span class="skin-swatch noel" aria-hidden="true"></span><span class="skin-option-text"><b>Noel</b><small>Xanh thông · đỏ rượu · vàng ấm</small></span><span class="skin-check" aria-hidden="true">✓</span></button><button type="button" class="skin-option" data-lb-skin="tet" aria-pressed="false"><span class="skin-swatch tet" aria-hidden="true"></span><span class="skin-option-text"><b>Tết 2027</b><small>Đỏ vàng · Xuân Đinh Mùi</small></span><span class="skin-check" aria-hidden="true">✓</span></button><button type="button" class="skin-option" data-lb-skin="auto" aria-pressed="false"><span class="skin-swatch auto" aria-hidden="true"></span><span class="skin-option-text"><b>Tự động theo lịch</b><small>Noel → Tết 2027</small></span><span class="skin-check" aria-hidden="true">✓</span></button>
           </div>
         </div>
       </div>
@@ -186,7 +193,7 @@
 
     <main id="view" tabindex="-1"><div class="loading">Đang tải dữ liệu…</div></main>
 
-    <footer class="footer">
+    <div class="hd-festive-strip" aria-hidden="true"><span class="hd-noel">🎄 🎅 ❄️ &nbsp; Giáng sinh an lành</span><span class="hd-tet">🌼 🧧 🏮 &nbsp; Chúc mừng năm mới 2027</span></div><footer class="footer">
       <p>Số liệu trích từ Phụ lục Bảng giá đất kèm theo Nghị quyết số 16/2025/NQ-HĐND ngày 09/12/2025 của HĐND tỉnh Cà Mau. Đơn giá gốc tính theo 1.000 đồng/m² (Vị trí 1 / mặt tiền).
         <a href="https://thuviennhadat.vn/vbpl/nghi-quyet-16-2025-nq-hdnd-bang-gia-dat-lan-dau-ca-mau-nam-2026-684976.html" target="_blank" rel="noopener">Xem văn bản gốc ↗</a></p>
       <p class="muted" id="dataDate"></p>
@@ -209,15 +216,20 @@
 
 (function(){
   'use strict';
-  const root=document.documentElement, btn=document.getElementById('lbSkinBtn'), picker=document.getElementById('lbSkinPicker');
+  function hdPeriod(now=Date.now()){return now<Date.parse('2027-01-01T00:00:00+07:00')?'noel':'tet';}
+const hdKey="landbeacon.skin"+'.seasonChoice';
+function hdChoice(){try{const x=JSON.parse(localStorage.getItem(hdKey)||'null');if(x&&x.period===hdPeriod())return x.value}catch(e){}return 'auto';}
+function hdSave(v){try{if(v==='auto')localStorage.removeItem(hdKey);else localStorage.setItem(hdKey,JSON.stringify({period:hdPeriod(),value:v}));}catch(e){}}
+
+const root=document.documentElement, btn=document.getElementById('lbSkinBtn'), picker=document.getElementById('lbSkinPicker');
   const items=Array.from(picker.querySelectorAll('[data-lb-skin]'));
-  const names={original:'Gốc',clay:'Clay',soft:'Soft UI',noel:'Noel'};
+  const names={original:'Gốc',clay:'Clay',soft:'Soft UI',noel:'Noel',tet:'Tết 2027',auto:'Tự động theo lịch'};
   function current(){return root.dataset.skin||'original';}
   function sync(){
     const k=current(), label=names[k]||names.original;
     btn.title='Chọn kiểu giao diện – '+label; btn.setAttribute('aria-label','Chọn kiểu giao diện, hiện tại: '+label);
-    items.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lbSkin===k)));
-    const colors={original:['#6A2FC8','#0B0720'],clay:['#8b6fe6','#17122b'],soft:['#e0e3ed','#242a39'],noel:['#176048','#10251c']};
+    items.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lbSkin===(hdChoice()==='auto'?'auto':k))));
+    const colors={original:['#6A2FC8','#0B0720'],clay:['#8b6fe6','#17122b'],soft:['#e0e3ed','#242a39'],noel:['#176048','#10251c'],tet:['#a72c3c','#30161a']};
     const color=(colors[k]||colors.original)[root.dataset.theme==='dark'?1:0];
     document.querySelectorAll('meta[name="theme-color"]').forEach(m=>m.setAttribute('content',color));
   }
@@ -227,7 +239,7 @@
     sync();picker.hidden=false;btn.setAttribute('aria-expanded','true');(items.find(b=>b.getAttribute('aria-pressed')==='true')||items[0]).focus();
   });
   items.forEach(b=>b.addEventListener('click',()=>{
-    const k=b.dataset.lbSkin;if(!Object.prototype.hasOwnProperty.call(names,k))return;
+    const pick=b.dataset.lbSkin;if(!Object.prototype.hasOwnProperty.call(names,pick))return;hdSave(pick);const k=pick==='auto'?hdPeriod():pick;
     if(k==='original')delete root.dataset.skin;else root.dataset.skin=k;
     try{localStorage.setItem('landbeacon.skin',k);}catch(e){}
     sync();close(true);
@@ -237,7 +249,8 @@
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!picker.hidden){e.preventDefault();close(true);}});
   window.addEventListener('hashchange',()=>{if(!picker.hidden)close(false);});
   new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['data-theme']});
-  sync();
+  function schedule(){let k=hdChoice();if(k==='auto')k=hdPeriod();if(['original','rose','classic'].includes(k)){delete root.dataset.skin;}else root.dataset.skin=k;sync();}
+ let period=hdPeriod();schedule();setInterval(()=>{if(period!==hdPeriod()){period=hdPeriod();schedule();}},1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&period!==hdPeriod()){period=hdPeriod();schedule();}});
 })();
 </script>
 </body>
